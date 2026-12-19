@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andy &amp; Elina — Marca personal</title>
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <div id="preloader">
+    <div class="loader-box">
+      <div class="loader-title">Bienvenido</div>
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <div class="loader-sub">CARGANDO</div>
+    </div>
+  </div>
+
+  <div class="nav-wrap">
+    <nav aria-label="Navegación principal">
+      <a href="#inicio" class="active">Inicio</a>
+      <a href="#acerca">Acerca</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#servicios">Servicios</a>
+    </nav>
+  </div>
+
+  <main class="wrap">
+    <section id="inicio" class="hero">
+      <div>
+        <h1>Hola, somos <strong>Andy &amp; Elina</strong></h1>
+        <div class="typing-row"><span id="typedRole"></span><span class="cursor"></span></div>
+        <p>
+          Estudiantes y creadores desde Crucita y Portoviejo. Unimos desarrollo web,
+          identidad y operación real para armar herramientas y piezas que sí se usan.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="https://wa.me/593988094960?text=Hola%20Andy%20y%20Elina%2C%20vi%20su%20portafolio" target="_blank" rel="noopener">Conversar</a>
+          <a class="btn ghost" href="#proyectos">Ver proyectos</a>
+        </div>
+        <div class="socials">
+          <a href="https://wa.me/593988094960?text=Hola%20Andy%20y%20Elina" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://github.com/Andy-Choez05" target="_blank" rel="noopener">GitHub</a>
+          <a href="#proyectos">Portafolio</a>
+        </div>
+      </div>
+
+      <div class="art-frame reveal is-visible">
+        <div class="art-placeholder">
+          <span>Ilustración o foto del dúo (assets/hero.jpg)</span>
+          <strong>Crucita · Manabí</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="acerca" class="block">
+      <div class="section-head reveal">
+        <h2>Acerca de Nosotros</h2>
+        <p>Quiénes somos y cómo trabajamos</p>
+      </div>
+      <div class="about-grid reveal">
+        <div class="portrait">
+          Aquí va su foto vertical o ilustración de estudio (assets/equipo.png)
+        </div>
+        <div class="about-col">
+          <h3>Andy Choez &amp; Elina</h3>
+          <p>
+            Andy estudia Ingeniería en Software en UTM y construye sistemas web ligeros
+            offline-first. Elina aporta criterio comercial, presentación, atención al
+            cliente y ritmo en el día a día.
+          </p>
+          <div class="meta-group">
+            <h4>Base &amp; Formación</h4>
+            <p style="margin:0">Universidad Técnica de Manabí · Operación en Crucita y Portoviejo</p>
+          </div>
+          <div class="meta-group">
+            <h4>Experiencia en campo</h4>
+            <p style="margin:0">Pruebas reales en caja, comandas, entregas y trato directo con clientes</p>
+          </div>
+          <div class="chips">
+            <span class="chip">Node.js / Express</span>
+            <span class="chip">Django / Python</span>
+            <span class="chip">MySQL / SQL</span>
+            <span class="chip">UI &amp; Placas</span>
+            <span class="chip">Offline-First</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="block">
+      <div class="section-head reveal">
+        <h2>Mis Proyectos</h2>
+        <p>Lo que hemos construido y probado</p>
+      </div>
+      <div class="cards-3">
+        <article class="card reveal">
+          <div class="card-thumb">PEZ GORDO POS</div>
+          <div class="card-body">
+            <h3>Pez Gordo POS</h3>
+            <p>Sistema de comandas, cierre diario y reportes por WhatsApp nacido de la operación en playa.</p>
+            <div class="chips">
+              <span class="chip">Web App</span><span class="chip">PWA</span><span class="chip">MySQL</span>
+            </div>
+            <a class="card-link" href="#contacto">Pedir demo →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">PLACAS RESEÑAS</div>
+          <div class="card-body">
+            <h3>Placas Personalizadas</h3>
+            <p>Piezas físicas con identidad del local y acceso rápido a reseñas para mesas y mostrador.</p>
+            <div class="chips">
+              <span class="chip">QR / NFC</span><span class="chip">Diseño</span>
+            </div>
+            <a class="card-link" href="#contacto">Cotizar placa →</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="card-thumb">WEB &amp; LANDINGS</div>
+          <div class="card-body">
+            <h3>Páginas &amp; Portafolios</h3>
+            <p>Sitios rápidos, limpios y desplegados en Vercel/Render para marcas y negocios locales.</p>
+            <div class="chips">
+              <span class="chip">HTML/CSS</span><span class="chip">Deploy</span>
+            </div>
+            <a class="card-link" href="#contacto">Consultar →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="servicios" class="block">
+      <div class="section-head reveal">
+        <h2>Mis Servicios</h2>
+        <p>Lo que podemos armar contigo</p>
+      </div>
+      <div class="cards-3">
+        <article class="card service-card reveal">
+          <div class="icon-box">W</div>
+          <h3>Desarrollo Web</h3>
+          <p>Sitios claros, paneles internos y aplicaciones ligeras listas para producción.</p>
+        </article>
+        <article class="card service-card reveal">
+          <div class="icon-box">P</div>
+          <h3>Placas &amp; Identidad</h3>
+          <p>Diseño de piezas físicas de reseñas y presencia visual coherente para locales.</p>
+        </article>
+        <article class="card service-card reveal">
+          <div class="icon-box">S</div>
+          <h3>Sistemas Locales</h3>
+          <p>Flujos de caja, comandas y acompañamiento cercano en entornos reales.</p>
+        </article>
+      </div>
+      <div id="contacto" class="cta-center reveal">
+        <a class="btn primary" href="https://wa.me/593988094960?text=Hola%20Andy%20y%20Elina%2C%20queremos%20cotizar" target="_blank" rel="noopener">Contrátanos</a>
+      </div>
+    </section>
+
+    <footer class="reveal">
+      <div>
+        <strong>Andy &amp; Elina</strong>
+        <p>Marca personal de software, diseño y soluciones prácticas para negocios.</p>
+      </div>
+      <div>
+        <strong>Secciones</strong>
+        <a href="#inicio">Inicio</a>
+        <a href="#acerca">Acerca</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#servicios">Servicios</a>
+      </div>
+      <div>
+        <strong>Contacto</strong>
+        <a href="https://github.com/Andy-Choez05" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://wa.me/593988094960?text=Hola%20Andy%20y%20Elina" target="_blank" rel="noopener">WhatsApp directo</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
